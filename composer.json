@@ -1,0 +1,22 @@
+{
+    "name": "clicalmani/i18n",
+    "description": "A simple PHP library for internationalization (i18n) and localization (l10n) support.",
+    "type": "library",
+    "require": {
+        "php": ">=8.4"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Clicalmani\\I18N\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "clicalmani",
+            "email": "clicalmani@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": false
+}
